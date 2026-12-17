@@ -1,0 +1,160 @@
+{
+  "specialist": {
+    "base_original": {
+      "recomputed_metrics": {
+        "cases": 47,
+        "requirements": 243,
+        "strict_json_pct": 0.0,
+        "recoverable_json_pct": 0.0,
+        "generation_cap_pct": 0.0,
+        "requirement_coverage_pct": 0.0,
+        "valid_status_coverage_pct": 0.0,
+        "end_to_end_status_accuracy_pct": 0.0,
+        "conditional_matched_status_accuracy_pct": null,
+        "macro_f1_pct": 0.0,
+        "abstention_recall_pct": 0.0,
+        "quote_grounding_pct": null,
+        "grounded_evidence_slot_coverage_pct": 0.0,
+        "emitted_quotes": 0,
+        "expected_evidence_slots": 699,
+        "duplicate_predictions": 0,
+        "extra_predictions": 0
+      },
+      "counts": {
+        "strict": 0,
+        "parsed": 0,
+        "cap": 0,
+        "duplicates": 0,
+        "extras": 0,
+        "gold": 243,
+        "matched": 0,
+        "valid_status": 0,
+        "correct": 0,
+        "slots": 699,
+        "grounded_slots": 0
+      }
+    },
+    "base_prompted": {
+      "recomputed_metrics": {
+        "cases": 47,
+        "requirements": 243,
+        "strict_json_pct": 70.21,
+        "recoverable_json_pct": 72.34,
+        "generation_cap_pct": 0.0,
+        "requirement_coverage_pct": 71.19,
+        "valid_status_coverage_pct": 71.19,
+        "end_to_end_status_accuracy_pct": 36.63,
+        "conditional_matched_status_accuracy_pct": 51.45,
+        "macro_f1_pct": 34.64,
+        "abstention_recall_pct": 7.69,
+        "quote_grounding_pct": 82.8,
+        "grounded_evidence_slot_coverage_pct": 59.08,
+        "emitted_quotes": 500,
+        "expected_evidence_slots": 699,
+        "duplicate_predictions": 4,
+        "extra_predictions": 6
+      },
+      "counts": {
+        "strict": 33,
+        "parsed": 34,
+        "cap": 0,
+        "duplicates": 4,
+        "extras": 6,
+        "gold": 243,
+        "matched": 173,
+        "valid_status": 173,
+        "correct": 89,
+        "slots": 699,
+        "grounded_slots": 413,
+        "quotes": 500,
+        "grounded": 414
+      }
+    },
+    "brieflock_prompted": {
+      "recomputed_metrics": {
+        "cases": 47,
+        "requirements": 243,
+        "strict_json_pct": 0.0,
+        "recoverable_json_pct": 97.87,
+        "generation_cap_pct": 0.0,
+        "requirement_coverage_pct": 97.94,
+        "valid_status_coverage_pct": 97.94,
+        "end_to_end_status_accuracy_pct": 51.44,
+        "conditional_matched_status_accuracy_pct": 52.52,
+        "macro_f1_pct": 44.82,
+        "abstention_recall_pct": 12.82,
+        "quote_grounding_pct": 98.96,
+        "grounded_evidence_slot_coverage_pct": 94.85,
+        "emitted_quotes": 672,
+        "expected_evidence_slots": 699,
+        "duplicate_predictions": 0,
+        "extra_predictions": 0
+      },
+      "counts": {
+        "strict": 0,
+        "parsed": 46,
+        "cap": 0,
+        "duplicates": 0,
+        "extras": 0,
+        "gold": 243,
+        "matched": 238,
+        "valid_status": 238,
+        "correct": 125,
+        "slots": 699,
+        "grounded_slots": 663,
+        "quotes": 672,
+        "grounded": 665
+      }
+    },
+    "common_matched": {
+      "requirements": 168,
+      "base_correct": 87,
+      "specialist_correct": 90
+    },
+    "data_review": {
+      "candidates": 50,
+      "accepted": 47,
+      "flagged_accepted": 10
+    }
+  },
+  "adaptive": {
+    "adaptive_sample": {
+      "cases": 5,
+      "requirements": 26,
+      "true_positives_from_rounded_recalls": {
+        "KEPT_SAFE": 9,
+        "CHANGED_WITH_PERMISSION": 1,
+        "BROKEN_PROMISE": 2,
+        "QUIETLY_DELETED": 0,
+        "NOT_ENOUGH_INFO": 1
+      },
+      "verification": "summary arithmetic only; original provider responses unavailable"
+    },
+    "before_feedback": {
+      "cases": 3,
+      "requirements": 15,
+      "true_positives_from_rounded_recalls": {
+        "KEPT_SAFE": 2,
+        "CHANGED_WITH_PERMISSION": 0,
+        "BROKEN_PROMISE": 1,
+        "QUIETLY_DELETED": 0,
+        "NOT_ENOUGH_INFO": 0
+      },
+      "verification": "summary arithmetic only; original provider responses unavailable"
+    },
+    "after_feedback": {
+      "cases": 3,
+      "requirements": 15,
+      "true_positives_from_rounded_recalls": {
+        "KEPT_SAFE": 3,
+        "CHANGED_WITH_PERMISSION": 1,
+        "BROKEN_PROMISE": 1,
+        "QUIETLY_DELETED": 0,
+        "NOT_ENOUGH_INFO": 1
+      },
+      "verification": "summary arithmetic only; original provider responses unavailable"
+    },
+    "caveat": "Before-feedback confusion matrix maps failed/unmatched requirements to NOT_ENOUGH_INFO; its diagonal is not the accuracy numerator."
+  },
+  "execution": "Offline CPU verification of existing saved outputs; no inference, training or API calls."
+}

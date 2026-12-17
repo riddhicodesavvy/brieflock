@@ -1,0 +1,244 @@
+case_id,requirement,expected,predicted,match_count,correct
+a4dbb2f937d40c9e,Central atrium with a retractable glass roof.,KEPT_SAFE,UNMATCHED,0,False
+a4dbb2f937d40c9e,Three-car garage with electric charging stations.,QUIETLY_DELETED,UNMATCHED,0,False
+a4dbb2f937d40c9e,Gym area with a sauna.,KEPT_SAFE,UNMATCHED,0,False
+a4dbb2f937d40c9e,Master suite with a walk-in closet and soaking tub.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+a4dbb2f937d40c9e,Accessibility ramps for elderly parents throughout the ground floor.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+50f2f9d0b29fda50,The police station must have a vehicle garage for 10 patrol cars.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+50f2f9d0b29fda50,The lockup must have 20 cells with CCTV monitoring.,BROKEN_PROMISE,UNMATCHED,0,False
+50f2f9d0b29fda50,The administrative office must be separate from the public interface.,KEPT_SAFE,UNMATCHED,0,False
+50f2f9d0b29fda50,The parade ground must be at least 500 sqm.,QUIETLY_DELETED,UNMATCHED,0,False
+50f2f9d0b29fda50,The armory must have biometric access and blast walls.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+750dfbeb98acf025,Courtyard with a central fire pit.,KEPT_SAFE,UNMATCHED,0,False
+750dfbeb98acf025,Guest wing with a separate living area.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+750dfbeb98acf025,Basement cinema with a projector screen.,BROKEN_PROMISE,UNMATCHED,0,False
+750dfbeb98acf025,Master suite with a freestanding tub.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+750dfbeb98acf025,Rainwater collection system for landscaping.,QUIETLY_DELETED,UNMATCHED,0,False
+89934b8ea6c7e96e,Construct 5 meeting rooms with a capacity of 6-12 people each.,KEPT_SAFE,UNMATCHED,0,False
+89934b8ea6c7e96e,Ensure the HDR workspace has restricted access control for security.,KEPT_SAFE,UNMATCHED,0,False
+89934b8ea6c7e96e,Provide a shared print room within the informal learning area accessible to all floor users.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+89934b8ea6c7e96e,Install biophilic design elements including indoor plants in the HDR workspace.,KEPT_SAFE,UNMATCHED,0,False
+89934b8ea6c7e96e,The staff breakout area must include industrial style pendant lighting.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+89934b8ea6c7e96e,All quiet rooms must be sized at exactly 2300mm L x 2200mm D x 2300mm H.,KEPT_SAFE,UNMATCHED,0,False
+b0b34907789edf38,1. The data center must have a backup generator.,KEPT_SAFE,UNMATCHED,0,False
+b0b34907789edf38,2. A cooling tower.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+b0b34907789edf38,3. A secure entrance.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+b0b34907789edf38,4. Server rooms with fire suppression.,QUIETLY_DELETED,UNMATCHED,0,False
+b0b34907789edf38,5. An office wing.,BROKEN_PROMISE,UNMATCHED,0,False
+d1b83ed780203059,Achieve a minimum 4.5-Star NABERS Energy rating for the base building to meet government sustainability targets.,KEPT_SAFE,UNMATCHED,0,False
+d1b83ed780203059,Retain at least 80% of the existing ceiling infrastructure to minimize construction waste and embodied carbon.,KEPT_SAFE,UNMATCHED,0,False
+d1b83ed780203059,Install clear glazing with external automated shading on all facades to replace the current heavily tinted glass causing thermal discomfort.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d1b83ed780203059,Create a non-conditioned resource room (wintergarden) on Level 4 to serve as a social forum and improve daylight penetration.,BROKEN_PROMISE,UNMATCHED,0,False
+d1b83ed780203059,"Ensure the total project budget does not exceed $7 million, split 60:40 between base building and tenancy.",NOT_ENOUGH_INFO,UNMATCHED,0,False
+1f6fcc8d28dc59d3,Design a custom wine cellar with humidity control.,KEPT_SAFE,UNMATCHED,0,False
+1f6fcc8d28dc59d3,Maintain a constant temperature of 55°F.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+1f6fcc8d28dc59d3,"Use racking for 1,000 bottles.",NOT_ENOUGH_INFO,UNMATCHED,0,False
+1f6fcc8d28dc59d3,Ensure the room is light-tight.,QUIETLY_DELETED,UNMATCHED,0,False
+1f6fcc8d28dc59d3,Include a tasting area with seating.,BROKEN_PROMISE,UNMATCHED,0,False
+45a432b03290c139,A dedicated utility room must include a deep utility sink suitable for washing muddy boots and filling large buckets.,KEPT_SAFE,UNMATCHED,0,False
+45a432b03290c139,The household requires a specific indoor drying area with ventilation to handle clothes drying during the monsoon season without using living spaces.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+45a432b03290c139,"Built-in storage must be provided at the everyday entrance for at least six pairs of boots, four heavy coats, and two bicycles.",BROKEN_PROMISE,UNMATCHED,0,False
+45a432b03290c139,The design must accommodate side-by-side placement of the washing machine and dryer to ensure easy loading for elderly family members.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+45a432b03290c139,"A separate, lockable cupboard within the utility zone is required for storing household paperwork, manuals, and spare keys.",QUIETLY_DELETED,UNMATCHED,0,False
+d96f97e861b25586,A separate entrance for guests to avoid the main living room.,KEPT_SAFE,UNMATCHED,0,False
+d96f97e861b25586,A laundry room connected to the drying yard.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d96f97e861b25586,A small organic kitchen garden on the terrace.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+d96f97e861b25586,A master bedroom with a walk-in closet and a soaking tub.,BROKEN_PROMISE,UNMATCHED,0,False
+d96f97e861b25586,An open-concept living and dining area.,QUIETLY_DELETED,UNMATCHED,0,False
+36dc18ea9e0d66b2,Professional culinary environments must blend industrial efficiency with aesthetic functionality.,KEPT_SAFE,UNMATCHED,0,False
+36dc18ea9e0d66b2,Ergonomic layouts must be optimized for Michelin standards.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+36dc18ea9e0d66b2,Ventilation systems must be high-capacity.,BROKEN_PROMISE,UNMATCHED,0,False
+36dc18ea9e0d66b2,Health code compliance must be strict.,QUIETLY_DELETED,UNMATCHED,0,False
+36dc18ea9e0d66b2,Workflow must be seamless.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c59b517bd3363b92,Remove the Butler's Pantry and expand the kitchen toward Bedroom 2.,KEPT_SAFE,UNMATCHED,0,False
+c59b517bd3363b92,Install a traditional enclosed shower and jacuzzi tub in the Master Bathroom.,KEPT_SAFE,UNMATCHED,0,False
+c59b517bd3363b92,Replace the Master Suite transom window with two standard windows.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c59b517bd3363b92,Move the Bedroom 4 window to the back wall.,KEPT_SAFE,UNMATCHED,0,False
+c59b517bd3363b92,Widen the Living Room media wall by 2 feet.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c59b517bd3363b92,Move the utility sink to the garage.,KEPT_SAFE,UNMATCHED,0,False
+db2a76c98d17afa2,The new Police Department Sally Port must maintain a 1-hour fire rating separation from adjacent areas.,KEPT_SAFE,UNMATCHED,0,False
+db2a76c98d17afa2,All public restrooms in the Town Hall wing must be fully ADA compliant.,KEPT_SAFE,UNMATCHED,0,False
+db2a76c98d17afa2,The existing maple trees in the playground area must be preserved and transplanted to the new landscape package.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+db2a76c98d17afa2,Solar array installation must be included in the initial GMP hard costs.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+db2a76c98d17afa2,A dedicated access control system by Connectivity Point must be installed at all entry points.,KEPT_SAFE,UNMATCHED,0,False
+f6749aa38663c8f5,Internal lobbies with automatic double sliding doors must have a minimum clear width of 1500 mm.,BROKEN_PROMISE,UNMATCHED,0,False
+f6749aa38663c8f5,Handrails in corridors must be installed on both sides of the main communication routes.,QUIETLY_DELETED,UNMATCHED,0,False
+f6749aa38663c8f5,Visual contrast must be used between floor and wall colors to assist users with visual impairments; monochromatic schemes are prohibited.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+f6749aa38663c8f5,The clear landing depth at the top and bottom of every stair flight must be at least 1200 mm.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+f6749aa38663c8f5,Single steps in circulation paths must be avoided; any change in level should be ramped or part of a full flight.,KEPT_SAFE,UNMATCHED,0,False
+89d21a35aafc6381,A wrap-around porch on the ground floor.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+89d21a35aafc6381,A master bath with a freestanding tub.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+89d21a35aafc6381,A dedicated mudroom for winter gear.,KEPT_SAFE,UNMATCHED,0,False
+89d21a35aafc6381,A kitchen with a separate scullery.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+89d21a35aafc6381,A basement media room with tiered seating.,KEPT_SAFE,UNMATCHED,0,False
+05ea4143b2ef8225,The ground floor must include a dedicated 200 sq. ft. home office with a separate external entrance for client meetings.,BROKEN_PROMISE,UNMATCHED,0,False
+05ea4143b2ef8225,The master bedroom suite on the first floor requires a walk-in closet of at least 80 sq. ft.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+05ea4143b2ef8225,A minimum of three covered parking spaces must be provided in the basement level.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+05ea4143b2ef8225,The kitchen layout must feature a central island with seating for four people.,KEPT_SAFE,UNMATCHED,0,False
+05ea4143b2ef8225,The total construction budget must not exceed ₹2.5 Crores excluding land cost.,QUIETLY_DELETED,UNMATCHED,0,False
+05ea4143b2ef8225,The façade design should incorporate traditional Jaipur sandstone cladding.,KEPT_SAFE,UNMATCHED,0,False
+64841adf36cb68cf,1. Rooftop terrace with a fire pit.,KEPT_SAFE,UNMATCHED,0,False
+64841adf36cb68cf,2. Separate home theater with tiered seating.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+64841adf36cb68cf,3. Guest suite with a kitchenette.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+64841adf36cb68cf,4. Indoor swimming pool with a cover.,BROKEN_PROMISE,UNMATCHED,0,False
+64841adf36cb68cf,5. Automated blinds for all south-facing windows.,QUIETLY_DELETED,UNMATCHED,0,False
+67ba54d401467cbf,The residential complex must have a swimming pool on the podium level.,KEPT_SAFE,UNMATCHED,0,False
+67ba54d401467cbf,Each 3BHK unit must include a utility balcony accessible from the kitchen.,KEPT_SAFE,UNMATCHED,0,False
+67ba54d401467cbf,The clubhouse must contain a gymnasium and a yoga studio.,BROKEN_PROMISE,UNMATCHED,0,False
+67ba54d401467cbf,Basement parking must have EV charging points for 20% of slots.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+67ba54d401467cbf,The entrance gate must be automated with facial recognition security.,QUIETLY_DELETED,UNMATCHED,0,False
+939be70159548f2c,1. Mixed-use development with 50 residential units and 10 retail shops.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+939be70159548f2c,2. Public plaza at the entrance with integrated seating and greenery.,KEPT_SAFE,UNMATCHED,0,False
+939be70159548f2c,3. Dedicated waste management area with separate recycling streams.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+939be70159548f2c,4. Minimum 2 residential lifts and 1 service lift.,QUIETLY_DELETED,UNMATCHED,0,False
+939be70159548f2c,5. Underground parking for 80 cars.,BROKEN_PROMISE,UNMATCHED,0,False
+86cc8d14c91051b0,Design a post-war housing block with timber-frame construction.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+86cc8d14c91051b0,Ensure units meet minimum spatial standards for families of four.,KEPT_SAFE,UNMATCHED,0,False
+86cc8d14c91051b0,Include communal laundry facilities on each floor.,KEPT_SAFE,UNMATCHED,0,False
+86cc8d14c91051b0,Use brick cladding to match the neighborhood context.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+86cc8d14c91051b0,Keep construction costs low for mass production.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c1355085c1a84754,The ground floor must feature a dedicated 400 sq ft reception area with a waiting zone for at least 12 people.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c1355085c1a84754,"Include three private consultation rooms, each with a minimum area of 150 sq ft and soundproofing.",KEPT_SAFE,UNMATCHED,0,False
+c1355085c1a84754,Provide a staff break room with a kitchenette and direct access to the rear service corridor.,BROKEN_PROMISE,UNMATCHED,0,False
+c1355085c1a84754,Ensure the main entrance has a ramp with a maximum 1:12 slope for wheelchair accessibility.,KEPT_SAFE,UNMATCHED,0,False
+c1355085c1a84754,Allocate space for two compact car parking spots within the building footprint.,QUIETLY_DELETED,UNMATCHED,0,False
+c1355085c1a84754,Install a server room with climate control capabilities near the central core.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+d385dd5c6d070a8d,Harvest rainwater to supply at least 30% of the project's non-potable water needs for irrigation and toilet flushing.,BROKEN_PROMISE,UNMATCHED,0,False
+d385dd5c6d070a8d,Develop a Legionella water management program including keeping hot water above 140°F until the point of use.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d385dd5c6d070a8d,Test water from all dwelling unit faucets for lead and install NSF/ANSI 53 filters if results are above 0.,QUIETLY_DELETED,UNMATCHED,0,False
+d385dd5c6d070a8d,Provide a drilled well with a hand pump to ensure access to potable water during power outages.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d385dd5c6d070a8d,Insulate all hot water pipes with sleeves having an R-value of at least 3.0 to minimize heat loss.,KEPT_SAFE,UNMATCHED,0,False
+3056668e2a305f81,A dedicated home office with soundproofing and a separate entrance for client meetings.,KEPT_SAFE,UNMATCHED,0,False
+3056668e2a305f81,An open-concept kitchen and living area with at least 450 sq. ft. of combined space.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+3056668e2a305f81,A master suite with a walk-in closet and an ensuite bathroom featuring a soaking tub.,KEPT_SAFE,UNMATCHED,0,False
+3056668e2a305f81,"A covered outdoor patio accessible from the living area, minimum 200 sq. ft.",BROKEN_PROMISE,UNMATCHED,0,False
+3056668e2a305f81,Provision for a future elevator shaft within the central core of the house.,QUIETLY_DELETED,UNMATCHED,0,False
+3056668e2a305f81,Two-car garage with direct internal access to the mudroom.,KEPT_SAFE,UNMATCHED,0,False
+c8d49a294c5ccd7e,1. High-tech gaming lounge with 30 high-end PC stations.,KEPT_SAFE,UNMATCHED,0,False
+c8d49a294c5ccd7e,2. Console area with 5 large screens and lounge seating.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c8d49a294c5ccd7e,3. Sound-proofed streaming booths (3 units).,BROKEN_PROMISE,UNMATCHED,0,False
+c8d49a294c5ccd7e,4. Snack bar and drink station.,QUIETLY_DELETED,UNMATCHED,0,False
+c8d49a294c5ccd7e,5. Dedicated server room with cooling.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c95c8c6704bdc57a,A modern art gallery with high ceilings (min 5m).,KEPT_SAFE,UNMATCHED,0,False
+c95c8c6704bdc57a,A climate-controlled storage room for artworks.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c95c8c6704bdc57a,A gift shop and a small cafe.,BROKEN_PROMISE,UNMATCHED,0,False
+c95c8c6704bdc57a,A dedicated curator's office with a view of the gallery.,QUIETLY_DELETED,UNMATCHED,0,False
+c95c8c6704bdc57a,An outdoor sculpture garden with integrated lighting.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+8ddb7516edd3bdc2,Mechanical parking systems must optimize vertical space in high-density areas.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+8ddb7516edd3bdc2,Municipal codes must be strictly navigated for approval.,KEPT_SAFE,UNMATCHED,0,False
+8ddb7516edd3bdc2,Structural innovation must be balanced with cost-effective solutions.,BROKEN_PROMISE,UNMATCHED,0,False
+8ddb7516edd3bdc2,Mobility solutions must address crowded city center needs.,QUIETLY_DELETED,UNMATCHED,0,False
+8ddb7516edd3bdc2,Safety systems must be redundant and reliable.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c1ca51ade0cb8920,The facility must include a Maggie's centre as part of the cancer care accommodation.,KEPT_SAFE,UNMATCHED,0,False
+c1ca51ade0cb8920,A nursery must be provided within the non-clinical accommodation block.,KEPT_SAFE,UNMATCHED,0,False
+c1ca51ade0cb8920,The fire strategy must allow for extended travel distances in the Radiotherapy Bunkers without additional compensatory measures.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c1ca51ade0cb8920,All nurse call stations must have multiple alarm handling capabilities including CCTV and drug cabinet integration.,KEPT_SAFE,UNMATCHED,0,False
+c1ca51ade0cb8920,The project must achieve full compliance with the NIPCM mandatory policy without any derogations.,BROKEN_PROMISE,UNMATCHED,0,False
+c1ca51ade0cb8920,A lightning protection system must be installed across the entire new facility.,KEPT_SAFE,UNMATCHED,0,False
+35e73894b4737f34,All closets must have doors that fully conceal the contents of the closet.,BROKEN_PROMISE,UNMATCHED,0,False
+35e73894b4737f34,"Provide a minimum of one 5 pound, 2A-10B-C rated fire extinguisher in each unit.",KEPT_SAFE,UNMATCHED,0,False
+35e73894b4737f34,"Ensure all driveways, streets, and parking lots are paved.",BROKEN_PROMISE,UNMATCHED,0,False
+35e73894b4737f34,The community room must be a single room sized to provide at least 15 SF per unit for developments up to 50 units.,BROKEN_PROMISE,UNMATCHED,0,False
+35e73894b4737f34,"Install semi-gloss or high-gloss enamel paint in laundry, maintenance, storage, and utility rooms in common areas.",KEPT_SAFE,UNMATCHED,0,False
+57f56dfe1bbbb799,1. The complex must include secure indoor bicycle parking for every resident.,BROKEN_PROMISE,UNMATCHED,0,False
+57f56dfe1bbbb799,2. Design direct elevator access from the bike parking to the residential floors.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+57f56dfe1bbbb799,3. Include a bike repair and wash station on the ground floor.,KEPT_SAFE,UNMATCHED,0,False
+57f56dfe1bbbb799,4. The facade must feature racks for balcony bike storage.,QUIETLY_DELETED,UNMATCHED,0,False
+57f56dfe1bbbb799,5. Create wide corridors to accommodate bicycle movement within the units.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+d02a4bc4e23ecc59,A dedicated prayer room (Pooja) on the ground floor.,KEPT_SAFE,UNMATCHED,0,False
+d02a4bc4e23ecc59,A large walk-in pantry for a home bakery.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d02a4bc4e23ecc59,A wrap-around balcony on the first floor.,BROKEN_PROMISE,UNMATCHED,0,False
+d02a4bc4e23ecc59,A three-car garage with internal access.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+d02a4bc4e23ecc59,A home gym with a dedicated shower.,QUIETLY_DELETED,UNMATCHED,0,False
+b1914018dea45a17,"Total floor area for the Boutique Hotel must not exceed 12,000 sq ft due to zoning.",KEPT_SAFE,UNMATCHED,0,False
+b1914018dea45a17,A rooftop infinity pool with a dedicated changing area.,KEPT_SAFE,UNMATCHED,0,False
+b1914018dea45a17,"Minimum of 15 luxury suites, each with a private balcony.",CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+b1914018dea45a17,A subterranean wine cellar with climate control and tasting area.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+b1914018dea45a17,A double-height lobby with a sculptural staircase.,QUIETLY_DELETED,UNMATCHED,0,False
+96c0ac2bd460f83c,The renovation must preserve the heritage facade.,KEPT_SAFE,UNMATCHED,0,False
+96c0ac2bd460f83c,Update the structure to modern seismic codes.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+96c0ac2bd460f83c,Use sustainable materials for the interior.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+96c0ac2bd460f83c,Maintain the original stairwell.,BROKEN_PROMISE,UNMATCHED,0,False
+96c0ac2bd460f83c,Add an elevator for accessibility.,QUIETLY_DELETED,UNMATCHED,0,False
+d48ba7b558fb5caa,"Grade-A office space with a minimum of 5,000 sqm total area.",BROKEN_PROMISE,UNMATCHED,0,False
+d48ba7b558fb5caa,Central atrium for natural light penetration to lower floors.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d48ba7b558fb5caa,"Three high-speed elevator banks for zoning (Low, Mid, High).",QUIETLY_DELETED,UNMATCHED,0,False
+d48ba7b558fb5caa,Basement level for secure server rooms and MEP plant.,KEPT_SAFE,UNMATCHED,0,False
+d48ba7b558fb5caa,Dedicated cafeteria space for 200 employees.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+73ae68ab88218a3c,1. A double-height ceiling in the foyer.,KEPT_SAFE,UNMATCHED,0,False
+73ae68ab88218a3c,2. A master bedroom with a walk-in closet.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+73ae68ab88218a3c,3. A separate utility room for laundry.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+73ae68ab88218a3c,4. A home office with a built-in library.,BROKEN_PROMISE,UNMATCHED,0,False
+73ae68ab88218a3c,5. A rooftop garden with a seating area.,QUIETLY_DELETED,UNMATCHED,0,False
+f6b0f3efe2d1db5c,A small-scale brewery with a fermentation area.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+f6b0f3efe2d1db5c,A tasting room for 20 customers.,KEPT_SAFE,UNMATCHED,0,False
+f6b0f3efe2d1db5c,A cold storage room for finished beer.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+f6b0f3efe2d1db5c,A grain silo area with an external loading point.,BROKEN_PROMISE,UNMATCHED,0,False
+f6b0f3efe2d1db5c,A retail counter for bottle sales.,QUIETLY_DELETED,UNMATCHED,0,False
+cb7bba57783908e0,The grandparents' suite must be on the ground floor with a step-free route directly from the covered parking to the bedroom.,KEPT_SAFE,UNMATCHED,0,False
+cb7bba57783908e0,"The master bathroom for the elders must include a level-access shower with a seat, non-slip stone, and grab rails.",KEPT_SAFE,UNMATCHED,0,False
+cb7bba57783908e0,A dedicated study room must be located immediately next to the grandparents' suite to serve as a future carer's room.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+cb7bba57783908e0,The family hall must be large enough to seat three generations for Friday lunch and festival dinners.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+cb7bba57783908e0,"A young couple's wing must have its own separate entrance, a small kitchen, and a private sitting room.",BROKEN_PROMISE,UNMATCHED,0,False
+cb7bba57783908e0,The plot must retain space on the eastern side for a future annex or separate villa for a married son.,QUIETLY_DELETED,UNMATCHED,0,False
+7260664938d525d5,1. The data center must have redundant power feeds from two substations.,KEPT_SAFE,UNMATCHED,0,False
+7260664938d525d5,2. Server halls must maintain a temperature of 20°C +/- 2°C.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+7260664938d525d5,3. A secure loading bay with biometric scanning for hardware delivery.,QUIETLY_DELETED,UNMATCHED,0,False
+7260664938d525d5,4. Office space for 30 engineers with open-plan layout.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+7260664938d525d5,5. A backup generator capable of running the facility for 48 hours.,BROKEN_PROMISE,UNMATCHED,0,False
+976b52c484625d89,The stucco specification must use Quikrete 1200-80 premixed product with an added sand mix of 210-250 lbs per bag to achieve a yield of 10-12 sq ft.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+976b52c484625d89,"Door Mark 2 (6'-0"" wide double door) must be equipped with Hardware Group 11 to ensure proper operation of both leaves.",NOT_ENOUGH_INFO,UNMATCHED,0,False
+976b52c484625d89,The occupant load calculation for the public area must account for single-sided booth seating only to simplify the exit strategy.,BROKEN_PROMISE,UNMATCHED,0,False
+976b52c484625d89,"All guide specifications for the Sto 6400 system must remain unedited with ""select one"" options left open for the contractor to decide during bidding.",KEPT_SAFE,UNMATCHED,0,False
+976b52c484625d89,"The exterior signage package must include panel FS-52 displaying ""FRESH SINCE DAY ONE EST. 1969"" on the left side elevation.",QUIETLY_DELETED,UNMATCHED,0,False
+32de99395facac65,Facing bricks must be through-coloured stock bricks; applied face or colour bricks are not acceptable.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+32de99395facac65,All timber used in the roof structure must be pressure impregnated with preservative.,BROKEN_PROMISE,UNMATCHED,0,False
+32de99395facac65,"Soffits, fascias, and bargeboards must be PVCu.",QUIETLY_DELETED,UNMATCHED,0,False
+32de99395facac65,Cavity trays must incorporate stopped ends and adequate weep holes through the external leaf.,KEPT_SAFE,UNMATCHED,0,False
+32de99395facac65,"Render, if used, must be through-coloured rather than painted.",NOT_ENOUGH_INFO,UNMATCHED,0,False
+98ae31d3f220feb9,A dedicated home office with soundproofing for virtual legal consultations.,KEPT_SAFE,UNMATCHED,0,False
+98ae31d3f220feb9,A separate entrance for the domestic staff leading directly to the utility area.,KEPT_SAFE,UNMATCHED,0,False
+98ae31d3f220feb9,At least three car parking spaces within the covered driveway.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+98ae31d3f220feb9,A rooftop terrace accessible via an internal staircase with a glass railing.,BROKEN_PROMISE,UNMATCHED,0,False
+98ae31d3f220feb9,A guest bedroom with an attached bathroom on the ground floor.,QUIETLY_DELETED,UNMATCHED,0,False
+98ae31d3f220feb9,Use of locally sourced red sandstone for the primary facade cladding.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+c6109a56be05247d,A dedicated home cinema room with acoustic treatment.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c6109a56be05247d,A double-height ceiling in the main living area.,BROKEN_PROMISE,UNMATCHED,0,False
+c6109a56be05247d,A separate servant's quarter with an attached toilet.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c6109a56be05247d,A wrap-around veranda on the ground floor.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+c6109a56be05247d,A rooftop garden with a pergola.,QUIETLY_DELETED,UNMATCHED,0,False
+9d80f1dfbc7ebb00,Install frameless shower screens in all 368 bathroom units.,KEPT_SAFE,UNMATCHED,0,False
+9d80f1dfbc7ebb00,Ensure all external windows are aluminium framed with fire-rated openings where required.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+9d80f1dfbc7ebb00,Provide ducted air conditioning systems for every residential apartment.,KEPT_SAFE,UNMATCHED,0,False
+9d80f1dfbc7ebb00,Include a car lift mechanism to maximize basement storage density.,QUIETLY_DELETED,UNMATCHED,0,False
+9d80f1dfbc7ebb00,Fit all bedroom floors with high-grade carpeting.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+bbbc7bb3dc900fb6,The minimum area for a habitable room when there are two or more rooms must be 8.0 sq.m.,KEPT_SAFE,UNMATCHED,0,False
+bbbc7bb3dc900fb6,Install a lift for the G+3 building structure.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+bbbc7bb3dc900fb6,The parking provision must include one accessible (PWD) stall with a width of 3.0 meters.,BROKEN_PROMISE,UNMATCHED,0,False
+bbbc7bb3dc900fb6,Ensure the rear setback is at least 4.0 meters for a garden.,QUIETLY_DELETED,UNMATCHED,0,False
+bbbc7bb3dc900fb6,The minimum area for a separate WC must be 1.2 sq.m.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+a13da9451b6c92c9,Develop a multifamily housing project with transit-oriented design.,KEPT_SAFE,UNMATCHED,0,False
+a13da9451b6c92c9,Include ground-floor retail to activate the street.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+a13da9451b6c92c9,Ensure 20% of units are affordable housing.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+a13da9451b6c92c9,Provide ample bike storage and repair stations.,BROKEN_PROMISE,UNMATCHED,0,False
+a13da9451b6c92c9,Use green roof technology for stormwater management.,QUIETLY_DELETED,UNMATCHED,0,False
+860a2f5c857eb6bb,"Total built-up area not to exceed 3,500 sq ft.",BROKEN_PROMISE,UNMATCHED,0,False
+860a2f5c857eb6bb,Dedicated home cinema room with acoustic treatment.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+860a2f5c857eb6bb,A double-height ceiling in the living area.,KEPT_SAFE,UNMATCHED,0,False
+860a2f5c857eb6bb,Four ensuite bedrooms on the first floor.,QUIETLY_DELETED,UNMATCHED,0,False
+860a2f5c857eb6bb,A semi-open courtyard for natural ventilation.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+b90fea066565d38b,A luxury car showroom with a capacity for 10 vehicles.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+b90fea066565d38b,A customer lounge with a high-end coffee bar.,KEPT_SAFE,UNMATCHED,0,False
+b90fea066565d38b,A dedicated vehicle service bay with a hydraulic lift.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+b90fea066565d38b,Floor-to-ceiling glass facades for maximum visibility.,BROKEN_PROMISE,UNMATCHED,0,False
+b90fea066565d38b,A private executive office for the dealership manager.,QUIETLY_DELETED,UNMATCHED,0,False
+d22a22da7b384e72,Provide a dedicated server room with independent cooling and biometric access control.,BROKEN_PROMISE,UNMATCHED,0,False
+d22a22da7b384e72,Create an open-plan workspace accommodating 45 desks with at least 1.5m spacing between rows.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d22a22da7b384e72,Include a client-facing reception area with a waiting lounge for six people.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False
+d22a22da7b384e72,"Install a pantry with a full-size refrigerator, dishwasher, and seating for eight staff.",KEPT_SAFE,UNMATCHED,0,False
+d22a22da7b384e72,Ensure the total fit-out cost does not exceed ₹1.8 Crores inclusive of MEP works.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+01c546a156d1cf6e,The art gallery must have white cube walls with track lighting.,KEPT_SAFE,UNMATCHED,0,False
+01c546a156d1cf6e,The storage must be climate-controlled for valuable art.,BROKEN_PROMISE,UNMATCHED,0,False
+01c546a156d1cf6e,The cafe must overlook the main exhibition hall.,QUIETLY_DELETED,UNMATCHED,0,False
+01c546a156d1cf6e,The entrance must have a wide ramp for accessibility.,NOT_ENOUGH_INFO,UNMATCHED,0,False
+01c546a156d1cf6e,The gift shop must be at the exit.,CHANGED_WITH_PERMISSION,UNMATCHED,0,False

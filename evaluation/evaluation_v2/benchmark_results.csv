@@ -1,0 +1,4 @@
+,cases,requirements,strict_json_pct,recoverable_json_pct,generation_cap_pct,requirement_coverage_pct,valid_status_coverage_pct,end_to_end_status_accuracy_pct,conditional_matched_status_accuracy_pct,macro_f1_pct,abstention_recall_pct,quote_grounding_pct,grounded_evidence_slot_coverage_pct,emitted_quotes,expected_evidence_slots,duplicate_predictions,extra_predictions
+base_original,47.0,243.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,699.0,0.0,0.0
+base_prompted,47.0,243.0,70.21,72.34,0.0,71.19,71.19,36.63,51.45,34.64,7.69,82.8,59.08,500.0,699.0,4.0,6.0
+brieflock_prompted,47.0,243.0,0.0,97.87,0.0,97.94,97.94,51.44,52.52,44.82,12.82,98.96,94.85,672.0,699.0,0.0,0.0

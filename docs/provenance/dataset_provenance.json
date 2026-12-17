@@ -1,0 +1,40 @@
+{
+  "evidence_type": "Saved Adaption datasets.list() output plus independently counted original local JSON",
+  "original": {
+    "name": "arch_brief",
+    "rows": 1001,
+    "count_verified_from_local_json": true,
+    "sha256": "a7a613551e55d60d46d9dda469de057db70284a311aafafdc0bf619e5fc21d9d",
+    "bytes": 4671293,
+    "dataset_id": "fc3ea1ee-b5e3-45b5-8e99-30973e8c6a53",
+    "kind": "invented"
+  },
+  "augmented": {
+    "name": "arch_brief (augmented)",
+    "rows": 19701,
+    "dataset_id": "87e11de0-b19c-465b-8cf6-801d1bedae96",
+    "source_dataset_id": "fc3ea1ee-b5e3-45b5-8e99-30973e8c6a53",
+    "kind": "augmented",
+    "status": "succeeded",
+    "count_verified_from_export": false,
+    "evidence": "adaption_dataset_listing.txt; original listing step 1073"
+  },
+  "expansion_ratio": 19.681318681318682,
+  "net_added_rows": 18700,
+  "limitations": [
+    "Full augmented export was not located; its row count is platform-reported metadata.",
+    "No verified training/evaluation disjointness.",
+    "No complete initial AutoScientist run configuration binding this augmented corpus to the evaluated adapter was located."
+  ],
+  "evaluation_archive": {
+    "filename": "evaluation_v2_20261216_144408_762025.zip",
+    "sha256": "cc04944864e387c45d08a04a06d623f2f1c135f84d5a859e8066b317723b4f07",
+    "bytes": 268702
+  },
+  "pinned_evaluation_revisions": {
+    "base": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "adapter": "9fc639f3208796a853f519b22cbace3ece2ab48f",
+    "dataset": "0b5612f8e900cbb339da4da50f5efe62b5d5b3f3"
+  },
+  "adaptive_source_dataset_sha256": "318bd8967edff97adabdc532baee2ded6ec9957ca834a41b10c5027afbd6c419"
+}

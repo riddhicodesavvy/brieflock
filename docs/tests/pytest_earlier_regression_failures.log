@@ -1,0 +1,370 @@
+.F...F..F.......                                                         [100%]
+================================== FAILURES ===================================
+_____________ test_audit_human_review_layer2_reuse_and_isolation ______________
+
+client = <starlette.testclient.TestClient object at 0x000001BDCC0FACD0>
+
+    def test_audit_human_review_layer2_reuse_and_isolation(client):
+        auth_a = client.post(
+            "/api/auth/register",
+            json={"email": "[REDACTED_TEST_EMAIL]", "password": "Password123!", "full_name": "User A"},
+        ).json()
+        auth_b = client.post(
+            "/api/auth/register",
+            json={"email": "[REDACTED_TEST_EMAIL]", "password": "Password123!", "full_name": "User B"},
+        ).json()
+        headers_a = {"Authorization": f"Bearer {auth_a['access_token']}"}
+        headers_b = {"Authorization": f"Bearer {auth_b['access_token']}"}
+    
+        pid_a = _setup_ready_project(client, headers_a, "Project Alpha")
+        pid_b = _setup_ready_project(client, headers_b, "Project Beta")
+    
+        def fake_worker(batches, is_complete_schedule, **kwargs):
+            b = batches[0]
+            raw = json.dumps(
+                {
+                    "items": [
+                        {
+                            "requirement": "Closed kitchen",
+                            "status": "BROKEN_PROMISE",
+                            "evidence": {
+                                "wishlist": "Closed kitchen",
+                                "notes": "Client has not approved.",
+                                "plan": "Open kitchen with island",
+                            },
+                            "reason": "Changed without approval.",
+                        },
+                        {
+                            "requirement": "Soundproof master bedroom",
+                            "status": "NOT_ENOUGH_INFO",
+                            "evidence": {
+                                "wishlist": "Soundproof master bedroom",
+                                "notes": None,
+                                "plan": "master bedroom acoustic insulation unspecified.",
+                            },
+                            "reason": "Acoustic insulation missing.",
+                        },
+                    ]
+                }
+            )
+            outcome = validate_model_output(
+                raw, b.requirements, b.wishlist, b.notes, b.plan, is_complete_schedule
+            )
+            return BatchInferenceResult(
+                raw_outputs=[raw],
+                combined_outcome=outcome,
+                model_id_label="ridcyber/brieflock-qwen3.5-4b-lora@9fc639f3",
+            )
+    
+>       with patch("app.api.routes_audits.run_batched_inference_with_retries", side_effect=fake_worker):
+
+tests\test_audit_and_feedback_memory.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1446: in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <unittest.mock._patch object at 0x000001BDCC1BB710>
+
+    def get_original(self):
+        target = self.getter()
+        name = self.attribute
+    
+        original = DEFAULT
+        local = False
+    
+        try:
+            original = target.__dict__[name]
+        except (AttributeError, KeyError):
+            original = getattr(target, name, DEFAULT)
+        else:
+            local = True
+    
+        if name in _builtins and isinstance(target, ModuleType):
+            self.create = True
+    
+        if not self.create and original is DEFAULT:
+>           raise AttributeError(
+                "%s does not have the attribute %r" % (target, name)
+            )
+E           AttributeError: <module 'app.api.routes_audits' from 'C:\\Users\\riddh\\Downloads\\College\\BriefLock\\backend\\app\\api\\routes_audits.py'> does not have the attribute 'run_batched_inference_with_retries'
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1419: AttributeError
+_ test_comparison_mode_partial_provider_failure_review_dedup_redaction_and_gates _
+
+client = <starlette.testclient.TestClient object at 0x000001BDCC641D10>
+db_session = <sqlalchemy.orm.session.Session object at 0x000001BDCC65A050>
+
+    def test_comparison_mode_partial_provider_failure_review_dedup_redaction_and_gates(client, db_session):
+        auth = client.post(
+            "/api/auth/register",
+            json={"email": "[REDACTED_TEST_EMAIL]", "password": "Password123!", "full_name": "Judge"},
+        ).json()
+        headers = {"Authorization": f"Bearer {auth['access_token']}"}
+        pid = _setup_project(client, headers, allow_adaptive_learning=False)
+    
+        # 1. Compare mode when BriefLock-4B GPU worker is unavailable (503) while Adaptive succeeds:
+        # Adaptive result MUST NOT be discarded!
+        adaptive_valid_json = json.dumps(
+            {
+                "items": [
+                    {
+                        "requirement": "Closed kitchen",
+                        "status": "BROKEN_PROMISE",
+                        "evidence": {
+                            "wishlist": "Closed kitchen",
+                            "notes": "Client has not approved.",
+                            "plan": "Open kitchen with island",
+                        },
+                        "reason": "Open kitchen violates brief without approval.",
+                    },
+                    {
+                        "requirement": "Dedicated home office",
+                        "status": "CHANGED_WITH_PERMISSION",
+                        "evidence": {
+                            "wishlist": "Dedicated home office",
+                            "notes": "approved moving office to north wing if sunlit.",
+                            "plan": "north wing sunlit home office retained",
+                        },
+                        "reason": "Client approved move to north wing and sunlit condition is satisfied.",
+                    },
+                    {
+                        "requirement": "Ground floor bedroom",
+                        "status": "QUIETLY_DELETED",
+                        "evidence": {
+                            "wishlist": "Ground floor bedroom",
+                            "notes": None,
+                            "plan": "3 upper bedrooms only.",
+                        },
+                        "reason": "Omitted from complete schedule without permission.",
+                    },
+                ]
+            }
+        )
+    
+        with patch(
+            "app.services.adaption_provider.call_adaption_responses_api",
+            return_value=AdaptionRawResponse(
+                raw_text=adaptive_valid_json,
+                response_id="resp_adap_001",
+                resolved_model="stack/qwen4-35b-a3b-1 (qwen4-35b-a3b)",
+                latency_ms=850,
+                cost_usd=0.00042,
+                usage_json={"input_tokens": 300, "output_tokens": 120, "total_tokens": 420},
+            ),
+        ):
+            comp_partial = client.post(
+                f"/api/projects/{pid}/audit",
+                headers=headers,
+                json={"auditMode": "compare", "idempotencyKey": "cmp-partial-1"},
+            )
+            assert comp_partial.status_code == 200, comp_partial.text
+            c_data = comp_partial.json()
+            assert c_data["auditMode"] == "compare"
+            assert c_data["providerRuns"]["brieflock-4b"]["status"] == "unavailable-model"
+            assert c_data["providerRuns"]["adaptive"]["status"] == "success"
+            assert len(c_data["comparisonRows"]) == 3
+            # Idempotent retry returns same group cleanly without duplicating AuditRun rows
+            comp_retry = client.post(
+                f"/api/projects/{pid}/audit",
+                headers=headers,
+                json={"auditMode": "compare", "idempotencyKey": "cmp-partial-1"},
+            )
+            assert comp_retry.status_code == 200
+            assert comp_retry.json()["auditId"] == c_data["auditId"]
+    
+        # 2. Both models succeed with one disagreement -> disagreementCount == 1 & identical snapshots!
+        b4_json = json.dumps(
+            {
+                "items": [
+                    {
+                        "requirement": "Closed kitchen",
+                        "status": "BROKEN_PROMISE",
+                        "evidence": {
+                            "wishlist": "Closed kitchen",
+                            "notes": "Client has not approved.",
+                            "plan": "Open kitchen with island",
+                        },
+                        "reason": "Unapproved open kitchen.",
+                    },
+                    {
+                        "requirement": "Dedicated home office",
+                        "status": "CHANGED_WITH_PERMISSION",
+                        "evidence": {
+                            "wishlist": "Dedicated home office",
+                            "notes": "approved moving office to north wing if sunlit.",
+                            "plan": "north wing sunlit home office retained",
+                        },
+                        "reason": "Approved move to sunlit north wing.",
+                    },
+                    {
+                        "requirement": "Ground floor bedroom",
+                        "status": "NOT_ENOUGH_INFO",
+                        "evidence": {
+                            "wishlist": "Ground floor bedroom",
+                            "notes": None,
+                            "plan": "3 upper bedrooms only.",
+                        },
+                        "reason": "Unclear whether ground level has sleeping alcove.",
+                    },
+                ]
+            }
+        )
+    
+        with (
+            patch(
+                "app.services.inference._call_brieflock_4b_backend",
+                return_value=(b4_json, 420),
+            ),
+            patch(
+                "app.services.adaption_provider.call_adaption_responses_api",
+                return_value=AdaptionRawResponse(
+                    raw_text=adaptive_valid_json,
+                    response_id="resp_adap_002",
+                    resolved_model="stack/qwen4-35b-a3b-1 (qwen4-35b-a3b)",
+                    latency_ms=710,
+                    cost_usd=0.00038,
+                    usage_json={"input_tokens": 300, "output_tokens": 115, "total_tokens": 415},
+                ),
+            ),
+        ):
+            both = client.post(
+                f"/api/projects/{pid}/audit",
+                headers=headers,
+                json={"auditMode": "compare", "idempotencyKey": "cmp-both-1"},
+            )
+            assert both.status_code == 200, both.text
+            b_data = both.json()
+            assert b_data["disagreementCount"] == 1
+            group_id = b_data["comparisonGroupId"]
+            runs = list(db_session.scalars(select(AuditRun).where(AuditRun.comparison_group_id == group_id)))
+            assert len(runs) == 2
+            assert runs[0].source_fingerprint == runs[1].source_fingerprint
+            assert runs[0].snapshot_wishlist == runs[1].snapshot_wishlist
+            assert runs[0].snapshot_notes == runs[1].snapshot_notes
+            assert runs[0].snapshot_plan == runs[1].snapshot_plan
+    
+            # Submit duplicate human reviews on the disagreement row -> FeedbackExample count stays 1, PII redacted!
+            disagree_row = next(r for r in b_data["comparisonRows"] if r["disagrees"])
+            fid = disagree_row["primaryFindingId"]
+            for note in ("Verified omission on complete rev3.", "Verified omission on complete rev3. Re-confirmed."):
+                r_post = client.post(
+                    f"/api/audits/{b_data['auditId']}/findings/{fid}/review",
+                    headers=headers,
+                    json={
+                        "reviewed_status": "QUIETLY_DELETED",
+                        "correction_reason": note,
+                        "supporting_evidence": "3 upper bedrooms only.",
+                        "owner_training_consent": True,
+                        "adaptive_feedback_consent": True,
+                    },
+                )
+                assert r_post.status_code == 200, r_post.text
+>               assert r_post.json()["secondary_model_prediction"] == "QUIETLY_DELETED"
+E               AssertionError: assert 'BROKEN_PROMISE' == 'QUIETLY_DELETED'
+E                 
+E                 - QUIETLY_DELETED
+E                 + BROKEN_PROMISE
+
+tests\test_dual_model_and_security.py:344: AssertionError
+______ test_lifecycle_failed_vs_success_reaudit_and_human_review_counts _______
+
+client = <starlette.testclient.TestClient object at 0x000001BDCC6C50D0>
+
+    def test_lifecycle_failed_vs_success_reaudit_and_human_review_counts(client):
+        headers, _ = _register_headers(client, "[REDACTED_TEST_EMAIL]")
+    
+        p = client.post(
+            "/api/projects",
+            headers=headers,
+            json={
+                "client_draft_id": "draft-villa-1",
+                "title": "Residence Audit",
+                "draft_requirements_text": "- Closed kitchen",
+            },
+        ).json()
+        pid = p["id"]
+    
+        client.post(
+            f"/api/projects/{pid}/requirements/confirm",
+            headers=headers,
+            json={"text": "- Closed kitchen", "source_filename": "brief.txt"},
+        )
+        client.patch(
+            f"/api/projects/{pid}",
+            headers=headers,
+            json={
+                "discussions": [
+                    {"date": "2026-03-05", "notes": "Client has not approved open kitchen."}
+                ]
+            },
+        )
+        client.post(
+            f"/api/projects/{pid}/schedules",
+            headers=headers,
+            json={
+                "filename": "rev3.txt",
+                "description": "Open kitchen with island.",
+                "is_complete_schedule": True,
+            },
+        )
+    
+        # 1. Failed inference (503 unavailable) -> remains DRAFT, count stays 0
+        fail_1 = client.post(f"/api/projects/{pid}/audit", headers=headers)
+        assert fail_1.status_code == 503
+        proj_after_fail = client.get(f"/api/projects/{pid}", headers=headers).json()
+        assert proj_after_fail["status"] == "DRAFT"
+        assert proj_after_fail["completed_audit_count"] == 0
+        assert client.get("/api/projects/summary", headers=headers).json()["completedProjectsCount"] == 0
+    
+        # 2. Failed inference (502 invalid output) -> remains DRAFT, count stays 0
+>       with patch(
+            "app.api.routes_audits.run_batched_inference_with_retries",
+            side_effect=InvalidModelOutputError("Bad JSON", "truncated", "{bad"),
+        ):
+
+tests\test_project_lifecycle.py:130: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1446: in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <unittest.mock._patch object at 0x000001BDD13AA710>
+
+    def get_original(self):
+        target = self.getter()
+        name = self.attribute
+    
+        original = DEFAULT
+        local = False
+    
+        try:
+            original = target.__dict__[name]
+        except (AttributeError, KeyError):
+            original = getattr(target, name, DEFAULT)
+        else:
+            local = True
+    
+        if name in _builtins and isinstance(target, ModuleType):
+            self.create = True
+    
+        if not self.create and original is DEFAULT:
+>           raise AttributeError(
+                "%s does not have the attribute %r" % (target, name)
+            )
+E           AttributeError: <module 'app.api.routes_audits' from 'C:\\Users\\riddh\\Downloads\\College\\BriefLock\\backend\\app\\api\\routes_audits.py'> does not have the attribute 'run_batched_inference_with_retries'
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1419: AttributeError
+============================== warnings summary ===============================
+..\..\..\..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\fastapi\testclient.py:1
+  [LOCAL_HOME]\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_audit_and_feedback_memory.py::test_audit_human_review_layer2_reuse_and_isolation
+FAILED tests/test_dual_model_and_security.py::test_comparison_mode_partial_provider_failure_review_dedup_redaction_and_gates
+FAILED tests/test_project_lifecycle.py::test_lifecycle_failed_vs_success_reaudit_and_human_review_counts
+3 failed, 13 passed, 1 warning in 56.81s

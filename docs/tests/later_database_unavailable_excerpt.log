@@ -1,0 +1,19 @@
+Selected exact lines from historical task-1484.log; local user paths redacted.
+Full environment-failure traceback omitted.
+
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.6.0 -- [LOCAL_HOME]\Downloads\College\BriefLock\backend\.venv\Scripts\python.exe
+rootdir: [LOCAL_HOME]\Downloads\College\BriefLock\backend
+collecting ... collected 19 items / 15 deselected / 4 selected
+E               psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               sqlalchemy.exc.OperationalError: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               sqlalchemy.exc.OperationalError: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               sqlalchemy.exc.OperationalError: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+E               sqlalchemy.exc.OperationalError: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5433 failed: Connection refused (0x0000274D/10061)
+ERROR tests/test_dual_model_and_security.py::test_modal_worker_auth_and_budget_stop_and_rate_limit
+ERROR tests/test_prompt_and_validation.py::test_markdown_fence_recovery_and_exact_grounding
+ERROR tests/test_prompt_and_validation.py::test_incomplete_schedule_blocks_quietly_deleted_and_flags_partial
+ERROR tests/test_prompt_and_validation.py::test_long_history_batches_preserve_all_requirements
+====================== 15 deselected, 4 errors in 5.25s =======================
