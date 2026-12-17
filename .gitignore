@@ -1,0 +1,37 @@
+# Dependencies & builds
+node_modules/
+.next/
+.vercel/
+out/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+.neon
+*.pem
+*.key
+
+# Python & virtual environments
+backend/.venv/
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local private data, DB files, GPU usage ledgers, & binaries
+backend/storage/
+modal_gpu_usage.json
+*.db
+*.sqlite
+*.sqlite3
+*.safetensors
+*.bin
+*.pt
+*.gguf
+tsconfig.tsbuildinfo
